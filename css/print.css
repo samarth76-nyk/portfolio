@@ -1,0 +1,69 @@
+/* Print stylesheet for Resume & Biodata pages */
+@page {
+  size: A4 portrait;
+  margin: 14mm;
+}
+
+body {
+  background: #ffffff !important;
+  color: #111111 !important;
+  font-size: 10.5pt;
+  line-height: 1.45;
+}
+
+.site-header,
+.site-footer,
+.page-intro,
+.resume-toolbar,
+.back-to-top,
+.skip-link,
+.no-print {
+  display: none !important;
+}
+
+.site-main,
+.container {
+  padding: 0 !important;
+  margin: 0 !important;
+  inline-size: 100% !important;
+  max-inline-size: none !important;
+}
+
+.resume-sheet,
+.panel,
+.table-wrapper {
+  border: 0 !important;
+  box-shadow: none !important;
+  background: #ffffff !important;
+  padding: 0 !important;
+  overflow: visible !important;
+}
+
+.resume-header {
+  border-block-end-color: #222222 !important;
+}
+
+.resume-section > h3,
+.eyebrow,
+.resume-subtitle,
+a {
+  color: #111111 !important;
+  text-decoration: none;
+}
+
+.data-table {
+  border: 1px solid #cccccc;
+}
+
+.data-table th,
+.data-table td {
+  border: 1px solid #cccccc !important;
+  background: #ffffff !important;
+  color: #111111 !important;
+}
+
+.resume-item,
+.panel,
+tr {
+  break-inside: avoid;
+}

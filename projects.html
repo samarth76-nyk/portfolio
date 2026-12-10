@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Academic and software engineering projects by Samarth A Nayak with interactive category filtering.">
+  <title>Projects | Samarth A Nayak</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/jquery-app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/favicon.svg" width="34" height="34" alt="">
+        <span>Samarth A Nayak</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#menu"></use></svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a class="nav-cta" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main" id="main-content" tabindex="-1">
+    <div class="container">
+      <header class="page-intro">
+        <div>
+          <p class="eyebrow">Engineering Portfolio</p>
+          <h1>Projects</h1>
+          <p class="page-lede">Filter academic coursework and personal builds by domain using jQuery.</p>
+        </div>
+      </header>
+
+      <div class="filter-bar" role="group" aria-label="Filter projects by category">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All (4)</button>
+        <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
+        <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web Dev</button>
+        <button class="filter-btn" type="button" data-filter="systems" aria-pressed="false">Systems</button>
+      </div>
+
+      <p id="projects-filter-status" class="visually-hidden" aria-live="polite"></p>
+
+      <div class="cards-grid">
+        <article id="campus-assist" class="panel" data-category="ai" data-reveal>
+          <span class="pill">AI / ML</span>
+          <h2>Campus Study Assistant</h2>
+          <p>
+            A lightweight retrieval-augmented study tool that indexes PDF lecture slides and generates topic summaries
+            with page references for exam preparation.
+          </p>
+          <ul class="tag-list" aria-label="Technologies used">
+            <li class="pill">Python</li>
+            <li class="pill">scikit-learn</li>
+            <li class="pill">FAISS</li>
+          </ul>
+        </article>
+
+        <article id="smart-attendance" class="panel" data-category="web" data-reveal>
+          <span class="pill">Web Dev</span>
+          <h2>Lab Attendance &amp; Tracker</h2>
+          <p>
+            Multi-section lab submission tracker featuring jQuery client-side validation, accessible form errors,
+            and printable A4 student receipts.
+          </p>
+          <ul class="tag-list" aria-label="Technologies used">
+            <li class="pill">HTML5</li>
+            <li class="pill">CSS3</li>
+            <li class="pill">jQuery</li>
+          </ul>
+        </article>
+
+        <article id="packet-visualizer" class="panel" data-category="systems" data-reveal>
+          <span class="pill">Systems</span>
+          <h2>Network Packet Visualizer</h2>
+          <p>
+            Interactive visualizer simulating TCP 3-way handshakes, RTT estimation, and sliding window acknowledgments
+            for Computer Networks laboratory demonstrations.
+          </p>
+          <ul class="tag-list" aria-label="Technologies used">
+            <li class="pill">JavaScript</li>
+            <li class="pill">HTML5 Canvas</li>
+            <li class="pill">Python</li>
+          </ul>
+        </article>
+
+        <article id="fake-review-detector" class="panel" data-category="ai" data-reveal>
+          <span class="pill">AI / ML</span>
+          <h2>Product Review Credibility Scorer</h2>
+          <p>
+            Text classification pipeline using TF-IDF features and logistic regression to flag suspiciously repetitive
+            e-commerce product reviews.
+          </p>
+          <ul class="tag-list" aria-label="Technologies used">
+            <li class="pill">Python</li>
+            <li class="pill">Pandas</li>
+            <li class="pill">NLP</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Samarth A Nayak. Built with semantic HTML5, CSS3, JavaScript &amp; jQuery.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top" hidden>
+    <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up"></use></svg>
+  </button>
+</body>
+</html>

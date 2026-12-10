@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Technical skills, programming languages, frameworks, and certifications of Samarth A Nayak.">
+  <title>Skills &amp; Certifications | Samarth A Nayak</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/favicon.svg" width="34" height="34" alt="">
+        <span>Samarth A Nayak</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#menu"></use></svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="skills.html" aria-current="page">Skills</a></li>
+          <li><a class="nav-cta" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main" id="main-content" tabindex="-1">
+    <div class="container">
+      <header class="page-intro">
+        <div>
+          <p class="eyebrow">Capabilities</p>
+          <h1>Skills &amp; Certifications</h1>
+          <p class="page-lede">Core programming languages, web technologies, tools, and verified academic coursework.</p>
+        </div>
+      </header>
+
+      <div class="cards-grid">
+        <section class="panel" aria-labelledby="skill-prog" data-reveal>
+          <h2 id="skill-prog">Programming Languages</h2>
+          <p><strong>Python</strong> &mdash; 90%</p>
+          <div class="skill-meter" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Python proficiency 90%">
+            <div class="skill-meter__fill" style="inline-size: 90%"></div>
+          </div>
+
+          <p style="margin-block-start: 1rem;"><strong>JavaScript (ES6+)</strong> &mdash; 85%</p>
+          <div class="skill-meter" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript proficiency 85%">
+            <div class="skill-meter__fill" style="inline-size: 85%"></div>
+          </div>
+
+          <p style="margin-block-start: 1rem;"><strong>C &amp; Java</strong> &mdash; 80%</p>
+          <div class="skill-meter" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="C and Java proficiency 80%">
+            <div class="skill-meter__fill" style="inline-size: 80%"></div>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="skill-web" data-reveal>
+          <h2 id="skill-web">Web Technologies</h2>
+          <p>Semantic HTML5, modern CSS Grid/Flexbox, responsive container queries, jQuery DOM manipulation, and RESTful APIs.</p>
+          <ul class="tag-list">
+            <li class="pill">HTML5</li>
+            <li class="pill">CSS3</li>
+            <li class="pill">jQuery 3.7</li>
+            <li class="pill">Bootstrap / Custom CSS</li>
+            <li class="pill">Node.js</li>
+            <li class="pill">MySQL</li>
+          </ul>
+        </section>
+
+        <section class="panel" aria-labelledby="skill-certs" data-reveal>
+          <h2 id="skill-certs">Certifications &amp; Coursework</h2>
+          <ul class="resume-list">
+            <li><strong>NPTEL (IIT Madras):</strong> Programming, Data Structures &amp; Algorithms using Python (Elite Silver)</li>
+            <li><strong>Coursera:</strong> Responsive Web Design &amp; Accessibility Fundamentals</li>
+            <li><strong>Core CSE Subjects:</strong> Data Structures, OS, DBMS, Computer Networks, Machine Learning</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Samarth A Nayak. Built with semantic HTML5, CSS3, JavaScript &amp; jQuery.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="skills.html" aria-current="page">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top" hidden>
+    <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up"></use></svg>
+  </button>
+</body>
+</html>

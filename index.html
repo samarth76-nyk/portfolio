@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Personal portfolio, resume, and bio-data of Samarth A Nayak, Computer Science and Engineering undergraduate.">
+  <title>Home | Samarth A Nayak — CSE Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/favicon.svg" width="34" height="34" alt="">
+        <span>Samarth A Nayak</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#menu"></use></svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a class="nav-cta" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main" id="main-content" tabindex="-1">
+    <div class="container">
+      <section class="hero-grid" aria-labelledby="home-heading">
+        <div>
+          <p class="eyebrow">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#map-pin"></use></svg>
+            Karnataka, India
+          </p>
+          <h1 id="home-heading">Hi, I’m Samarth A Nayak.</h1>
+
+          <div class="hero-role" data-role-ticker>
+            <span class="visually-hidden">Computer Science &amp; Engineering Student, Full-Stack Web Developer, AI &amp; Machine Learning Enthusiast, Python &amp; JavaScript Programmer</span>
+            <span aria-hidden="true">
+              <span data-role-text>Computer Science &amp; Engineering Student</span><span class="hero-role__cursor"></span>
+            </span>
+            <button
+              class="hero-role__toggle"
+              type="button"
+              data-role-toggle
+              aria-label="Pause role animation"
+              hidden
+            >
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#pause"></use></svg>
+            </button>
+          </div>
+
+          <p class="hero-intro">
+            I am a third-year Computer Science and Engineering undergraduate passionate about accessible web engineering,
+            applied machine learning, and clean software architecture. Browse my printable resume, structured bio-data,
+            and academic projects below.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button--primary" href="resume.html">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#file-text"></use></svg>
+              View Resume
+            </a>
+            <a class="button button--secondary" href="biodata.html">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#id-card"></use></svg>
+              View Bio-data
+            </a>
+            <a class="button button--secondary" href="projects.html">
+              Explore Projects
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-portrait">
+          <img src="assets/avatar.svg" alt="Portrait placeholder for Samarth A Nayak" width="400" height="440">
+        </figure>
+      </section>
+
+      <ul class="facts-grid" aria-label="Academic snapshot">
+        <li data-reveal>
+          <span class="facts-label">Degree Program</span>
+          <strong>B.E. Computer Science &amp; Engineering</strong>
+        </li>
+        <li data-reveal>
+          <span class="facts-label">Academic Standing</span>
+          <strong>3rd Year (5th Semester) &middot; CGPA 8.92</strong>
+        </li>
+        <li data-reveal>
+          <span class="facts-label">Institution</span>
+          <strong>Canara Engineering College</strong>
+        </li>
+      </ul>
+
+      <section class="section-block" aria-labelledby="featured-heading">
+        <div class="section-header" data-reveal>
+          <div>
+            <p class="eyebrow">Featured Work</p>
+            <h2 id="featured-heading">Selected Academic Projects</h2>
+          </div>
+          <a href="projects.html">View all projects &rarr;</a>
+        </div>
+
+        <div class="cards-grid">
+          <article class="panel" data-reveal>
+            <a class="card-link" href="projects.html#campus-assist">
+              <h3>Campus Study Assistant</h3>
+              <p>Retrieval-augmented Q&amp;A helper built to summarize lecture notes and past university question papers.</p>
+              <div class="card-link__meta">
+                <span class="pill">AI / ML</span>
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg>
+              </div>
+            </a>
+          </article>
+
+          <article class="panel" data-reveal>
+            <a class="card-link" href="projects.html#smart-attendance">
+              <h3>Lab Attendance &amp; Tracker</h3>
+              <p>Responsive web dashboard with jQuery validation and CSV export for managing semester lab submissions.</p>
+              <div class="card-link__meta">
+                <span class="pill">Web Dev</span>
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg>
+              </div>
+            </a>
+          </article>
+
+          <article class="panel" data-reveal>
+            <a class="card-link" href="projects.html#packet-visualizer">
+              <h3>Network Packet Visualizer</h3>
+              <p>Python and Canvas tool demonstrating TCP handshake states and congestion window behavior interactively.</p>
+              <div class="card-link__meta">
+                <span class="pill">Systems</span>
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Samarth A Nayak. Built with semantic HTML5, CSS3, JavaScript &amp; jQuery.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top" hidden>
+    <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up"></use></svg>
+  </button>
+</body>
+</html>

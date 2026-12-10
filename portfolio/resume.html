@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Printable Curriculum Vitae and Resume of Samarth A Nayak — Education, Technical Skills, Projects, and Achievements.">
+  <title>Resume | Samarth A Nayak</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/jquery-app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/favicon.svg" width="34" height="34" alt="">
+        <span>Samarth A Nayak</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#menu"></use></svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html" aria-current="page">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a class="nav-cta" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main" id="main-content" tabindex="-1">
+    <div class="container">
+      <header class="page-intro">
+        <div>
+          <p class="eyebrow">Curriculum Vitae</p>
+          <h1>Resume</h1>
+          <p class="page-lede">Formatted for screen reading and clean A4 printing. Use Print / Save as PDF to export a copy.</p>
+        </div>
+        <div class="resume-toolbar">
+          <button class="button button--primary" type="button" data-print-page hidden>
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#printer"></use></svg>
+            Print / Save PDF
+          </button>
+          <a class="button button--secondary" href="biodata.html">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#id-card"></use></svg>
+            Open Bio-data
+          </a>
+        </div>
+      </header>
+
+      <article class="resume-sheet" aria-labelledby="resume-name">
+        <header class="resume-header">
+          <h2 id="resume-name">Samarth A Nayak</h2>
+          <p class="resume-subtitle">B.E. Computer Science &amp; Engineering Undergraduate (5th Semester)</p>
+          <address class="resume-contact">
+            <span>Mangaluru, Karnataka</span>
+            <a href="mailto:samarth.nayak@example.com">samarth.nayak@example.com</a>
+            <a href="tel:+919876543210">+91 98765 43210</a>
+            <a href="https://github.com/username">github.com/username</a>
+            <a href="https://www.linkedin.com/in/username">linkedin.com/in/username</a>
+          </address>
+        </header>
+
+        <section class="resume-section" aria-labelledby="sec-objective">
+          <h3 id="sec-objective">Career Objective</h3>
+          <p>
+            Motivated third-year Computer Science and Engineering student seeking a software engineering internship where I can
+            apply strong fundamentals in data structures, full-stack web development, and applied machine learning to ship
+            reliable, user-centered products.
+          </p>
+        </section>
+
+        <section class="resume-section" aria-labelledby="sec-education">
+          <h3 id="sec-education">Education</h3>
+          <div tabindex="0" role="region" aria-labelledby="edu-table-caption" class="table-wrapper">
+            <table
+              class="data-table edu-table"
+              style="--label-2: 'Institution'; --label-3: 'Board / University'; --label-4: 'Duration'; --label-5: 'Result';"
+            >
+              <caption id="edu-table-caption">Academic Qualifications</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Qualification</th>
+                  <th scope="col">Institution</th>
+                  <th scope="col">Board / University</th>
+                  <th scope="col">Duration</th>
+                  <th scope="col">Result</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">B.E. in Computer Science &amp; Engineering</th>
+                  <td>Canara Engineering College</td>
+                  <td>VTU, Belagavi</td>
+                  <td><time datetime="2023">2023</time> &ndash; Present (5th Sem)</td>
+                  <td>8.92 CGPA</td>
+                </tr>
+                <tr>
+                  <th scope="row">Pre-University Course (Class XII, PCMC)</th>
+                  <td>PU College, Karnataka</td>
+                  <td>DPUE Karnataka</td>
+                  <td><time datetime="2021">2021</time> &ndash; <time datetime="2023">2023</time></td>
+                  <td>94.2%</td>
+                </tr>
+                <tr>
+                  <th scope="row">Secondary School (Class X)</th>
+                  <td>St. Xavier High School</td>
+                  <td>KSEEB / CBSE</td>
+                  <td><time datetime="2021">2021</time></td>
+                  <td>95.6%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="resume-section" aria-labelledby="sec-skills">
+          <h3 id="sec-skills">Technical Skills</h3>
+          <ul class="resume-list">
+            <li><strong>Languages:</strong> Python, C, Java, JavaScript (ES6+), HTML5, CSS3, SQL</li>
+            <li><strong>Web &amp; Libraries:</strong> jQuery, Node.js, Express, REST APIs, Responsive Grid &amp; Flexbox</li>
+            <li><strong>AI &amp; Data:</strong> NumPy, Pandas, scikit-learn, Prompt Engineering, Matplotlib</li>
+            <li><strong>Developer Tools:</strong> Git, GitHub, VS Code, Linux CLI, Chrome DevTools, GitHub Pages</li>
+          </ul>
+        </section>
+
+        <section class="resume-section" aria-labelledby="sec-projects">
+          <h3 id="sec-projects">Academic &amp; Personal Projects</h3>
+
+          <div class="resume-item">
+            <div class="resume-item__head">
+              <strong>Campus Study Assistant (RAG Notes Summarizer)</strong>
+              <span class="resume-item__date">2026 &middot; Python, Embeddings</span>
+            </div>
+            <ul class="resume-list">
+              <li>Indexed semester lecture slides into semantic chunks to answer syllabus questions with source citations.</li>
+              <li>Reduced exam revision lookup time across 12 core CSE subjects.</li>
+            </ul>
+          </div>
+
+          <div class="resume-item">
+            <div class="resume-item__head">
+              <strong>Lab Attendance &amp; Assignment Tracker</strong>
+              <span class="resume-item__date">2025 &middot; HTML5, CSS3, jQuery</span>
+            </div>
+            <ul class="resume-list">
+              <li>Built a responsive student submission portal with client-side jQuery validation and printable receipt output.</li>
+              <li>Implemented accessible ARIA error feedback and tabular CSV export.</li>
+            </ul>
+          </div>
+
+          <div class="resume-item">
+            <div class="resume-item__head">
+              <strong>Network Packet &amp; TCP State Visualizer</strong>
+              <span class="resume-item__date">2025 &middot; JavaScript, HTML5 Canvas</span>
+            </div>
+            <ul class="resume-list">
+              <li>Simulated 3-way handshake, packet loss recovery, and sliding window animations for Computer Networks lab.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="resume-section" aria-labelledby="sec-achievements">
+          <h3 id="sec-achievements">Certifications &amp; Activities</h3>
+          <ul class="resume-list">
+            <li>NPTEL Elite Silver Certification in Programming, Data Structures and Algorithms using Python.</li>
+            <li>Top 10 Finalist, Inter-College Smart Campus Hackathon (2025).</li>
+            <li>Active Member, College Coding &amp; Open-Source Club — mentored first-year students in Git &amp; Web Basics.</li>
+          </ul>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Samarth A Nayak. Built with semantic HTML5, CSS3, JavaScript &amp; jQuery.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html" aria-current="page">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top" hidden>
+    <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up"></use></svg>
+  </button>
+</body>
+</html>

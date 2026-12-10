@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Official Bio-data of Samarth A Nayak including personal details, family background, languages known, hobbies, and declaration.">
+  <title>Bio-data | Samarth A Nayak</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/favicon.svg" width="34" height="34" alt="">
+        <span>Samarth A Nayak</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#menu"></use></svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html" aria-current="page">Bio-data</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a class="nav-cta" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main" id="main-content" tabindex="-1">
+    <div class="container">
+      <header class="page-intro">
+        <div>
+          <p class="eyebrow">Personal Record</p>
+          <h1>Bio-data</h1>
+          <p class="page-lede">Structured personal, educational, and language details presented with semantic HTML tables and definition lists.</p>
+        </div>
+        <div class="resume-toolbar">
+          <button class="button button--primary" type="button" data-print-page hidden>
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#printer"></use></svg>
+            Print Bio-data
+          </button>
+          <a class="button button--secondary" href="resume.html">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#file-text"></use></svg>
+            View Resume
+          </a>
+        </div>
+      </header>
+
+      <div class="biodata-layout">
+        <section class="panel" aria-labelledby="personal-table-heading" data-reveal>
+          <h2 id="personal-table-heading">Personal Particulars</h2>
+          <div tabindex="0" role="region" aria-labelledby="biodata-table-caption" class="table-wrapper">
+            <table class="data-table biodata-table" style="--label-2: 'Particulars';">
+              <caption id="biodata-table-caption">Official Candidate Bio-data Sheet</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Field</th>
+                  <th scope="col">Information</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Full Name</th>
+                  <td>Samarth A Nayak</td>
+                </tr>
+                <tr>
+                  <th scope="row">Father’s Name</th>
+                  <td>A. Nayak</td>
+                </tr>
+                <tr>
+                  <th scope="row">Mother’s Name</th>
+                  <td>Update Mother’s Name</td>
+                </tr>
+                <tr>
+                  <th scope="row">Date of Birth</th>
+                  <td><time datetime="2005-08-14">14 August 2005</time></td>
+                </tr>
+                <tr>
+                  <th scope="row">Gender</th>
+                  <td>Male</td>
+                </tr>
+                <tr>
+                  <th scope="row">Nationality</th>
+                  <td>Indian</td>
+                </tr>
+                <tr>
+                  <th scope="row">Marital Status</th>
+                  <td>Single</td>
+                </tr>
+                <tr>
+                  <th scope="row">Permanent Address</th>
+                  <td>Mangaluru, Dakshina Kannada, Karnataka</td>
+                </tr>
+                <tr>
+                  <th scope="row">Email Address</th>
+                  <td><a href="mailto:samarth.nayak@example.com">samarth.nayak@example.com</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Mobile Number</th>
+                  <td><a href="tel:+919876543210">+91 98765 43210</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="additional-info-heading" data-reveal>
+          <h2 id="additional-info-heading">Languages, Strengths &amp; Interests</h2>
+          <dl class="biodata-dl">
+            <div>
+              <dt>Languages Known</dt>
+              <dd>English (Fluent), Kannada (Native), Hindi (Fluent)</dd>
+            </div>
+            <div>
+              <dt>Core Strengths</dt>
+              <dd>Analytical Problem Solving, Team Collaboration, Quick Adaptability</dd>
+            </div>
+            <div>
+              <dt>Hobbies &amp; Interests</dt>
+              <dd>Competitive Coding, Open-Source Reading, Photography, Badminton</dd>
+            </div>
+            <div>
+              <dt>Highest Qualification</dt>
+              <dd>B.E. Computer Science &amp; Engineering, Canara Engineering College (Pursuing, 5th Semester)</dd>
+            </div>
+          </dl>
+
+          <div class="declaration-box">
+            <div>
+              <h3>Declaration</h3>
+              <p>I hereby declare that all the information furnished above is true and accurate to the best of my knowledge and belief.</p>
+              <p><strong>Place:</strong> Mangaluru &nbsp;&middot;&nbsp; <strong>Date:</strong> <time datetime="2026-12-10">10 December 2026</time></p>
+            </div>
+            <div>
+              <p><strong>Signature</strong><br><em>Samarth A Nayak</em></p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Samarth A Nayak. Built with semantic HTML5, CSS3, JavaScript &amp; jQuery.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html" aria-current="page">Bio-data</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top" hidden>
+    <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up"></use></svg>
+  </button>
+</body>
+</html>

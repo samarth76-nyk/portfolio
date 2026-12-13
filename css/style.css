@@ -616,6 +616,7 @@ a:hover {
   inline-size: 100%;
   aspect-ratio: 10 / 11;
   object-fit: cover;
+  object-position: center 20%;
   border-radius: var(--radius-lg);
   border: 1px solid var(--border);
   box-shadow: var(--shadow);
